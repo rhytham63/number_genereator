@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # number_generator
 
 A new Flutter project.
@@ -15,3 +16,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# number_genereator
+Classroom task
+>>>>>>> 7e0b8eb0d00c7fdbda114caebd57f2340dd8a87f
